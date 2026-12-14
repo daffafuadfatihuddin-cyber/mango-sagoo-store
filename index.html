@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff8ec">
+  <title>Mango Sago Store — Segarnya Mangga dalam Setiap Sendok</title>
+  <meta name="description" content="Nikmati mango sago segar dan creamy. Pilih favoritmu dan pesan dengan mudah di Mango Sago Store.">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Freshly made · Creamy · Mango goodness every day</div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Mango Sago Store beranda">
+      <span class="brand-mark" aria-hidden="true">🥭</span>
+      <span class="brand-name">mango<span>sago</span><small>STORE</small></span>
+    </a>
+    <nav class="desktop-nav" aria-label="Navigasi utama">
+      <a href="#home">Beranda</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Tentang Kami</a>
+    </nav>
+    <button class="cart-button" id="open-cart" type="button" aria-label="Buka keranjang">
+      <span aria-hidden="true">🛍</span> Keranjang <b id="cart-count">0</b>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> DESSERT FAVORITMU</p>
+        <h1>Manisnya mangga,<br><em>selembut</em> sago.</h1>
+        <p class="hero-description">Perpaduan mangga yang segar, sago kenyal, dan creamy milk dalam satu dessert yang bikin hari jadi lebih cerah.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#menu">Lihat Menu <span>→</span></a>
+          <span class="fresh-note"> dibuat segar setiap hari</span>
+        </div>
+        <div class="hero-stats">
+          <div><strong>Fresh</strong><small>Bahan pilihan</small></div>
+          <div><strong>Creamy</strong><small>Tekstur lembut</small></div>
+          <div><strong>Happy</strong><small>Setiap suapan</small></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi dessert mango sago">
+        <div class="sun-shape"></div>
+        <div class="leaf leaf-one"></div><div class="leaf leaf-two"></div>
+        <div class="hero-fruit">🥭</div>
+        <div class="dessert-cup">
+          <div class="cup-top"><span></span><span></span><span></span><span></span></div>
+          <div class="cup-body"><i></i><i></i><i></i><b>mango<br>sago</b></div>
+          <div class="cup-bottom"></div>
+        </div>
+        <div class="floating-tag">100% <small>GOOD MOOD</small></div>
+        <div class="art-caption">A little cup of sunshine ☀️</div>
+      </div>
+    </section>
+
+    <section class="benefit-strip" aria-label="Keunggulan">
+      <div>🥭 <span>Mangga pilihan</span></div>
+      <div>🥛 <span>Rasa creamy</span></div>
+      <div>✨ <span>Dibuat fresh</span></div>
+      <div>💛 <span>Manis pas</span></div>
+    </section>
+
+    <section class="menu-section section-wrap" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">PILIHAN HARI INI</p>
+          <h2>Temukan <em>favoritmu.</em></h2>
+          <p class="section-subtitle">Ada yang klasik, ada yang ekstra. Semuanya dibuat untuk menemani harimu.</p>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="product-search" type="search" placeholder="Cari menu..." aria-label="Cari menu">
+        </label>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter menu">
+        <button class="filter-chip active" data-filter="all" type="button">Semua menu</button>
+        <button class="filter-chip" data-filter="classic" type="button">Classic</button>
+        <button class="filter-chip" data-filter="special" type="button">Special</button>
+        <button class="filter-chip" data-filter="drink" type="button">Minuman</button>
+      </div>
+
+      <div class="product-grid" id="product-grid">
+        <article class="product-card" data-category="classic" data-name="classic mango sago">
+          <div class="product-visual visual-yellow"><span class="product-label">BEST SELLER</span><div class="mini-cup">🥭<small>•••</small></div></div>
+          <div class="product-info"><div><h3>Classic Mango Sago</h3><p>Signature mango, sago, dan creamy milk.</p></div><div class="product-buy"><strong>Rp18.000</strong><button class="add-button" data-id="classic" type="button" aria-label="Tambah Classic Mango Sago">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="special" data-name="cheese mango sago">
+          <div class="product-visual visual-peach"><span class="product-label">CREAMY</span><div class="mini-cup">🧀<small>🥭</small></div></div>
+          <div class="product-info"><div><h3>Cheese Mango Sago</h3><p>Sentuhan cheese cream yang gurih dan lembut.</p></div><div class="product-buy"><strong>Rp22.000</strong><button class="add-button" data-id="cheese" type="button" aria-label="Tambah Cheese Mango Sago">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="special" data-name="extra mango sago">
+          <div class="product-visual visual-green"><span class="product-label">EXTRA FRUIT</span><div class="mini-cup">🥭<small>🥭</small></div></div>
+          <div class="product-info"><div><h3>Extra Mango Sago</h3><p>Lebih banyak potongan mangga di setiap cup.</p></div><div class="product-buy"><strong>Rp25.000</strong><button class="add-button" data-id="extra" type="button" aria-label="Tambah Extra Mango Sago">+</button></div></div>
+        </article>
+        <article class="product-card" data-category="drink" data-name="mango milk">
+          <div class="product-visual visual-lilac"><span class="product-label">FRESH</span><div class="mini-cup">🥤<small>🥭</small></div></div>
+          <div class="product-info"><div><h3>Mango Milk</h3><p>Minuman mangga creamy yang menyegarkan.</p></div><div class="product-buy"><strong>Rp15.000</strong><button class="add-button" data-id="milk" type="button" aria-label="Tambah Mango Milk">+</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Menu tidak ditemukan. Coba kata kunci lain, ya.</p>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-illustration"><div class="about-circle">🥭</div><span class="sparkle s1">✦</span><span class="sparkle s2">✧</span></div>
+      <div class="about-copy"><p class="eyebrow">CERITA MANGO SAGO</p><h2>Dibuat sederhana,<br><em>dinikmati istimewa.</em></h2><p>Kami percaya dessert yang enak dimulai dari bahan yang baik. Mango Sago Store menghadirkan perpaduan mangga, sago, dan susu yang menyenangkan untuk dinikmati kapan saja.</p><a href="#menu" class="text-link">Jelajahi menu <span>→</span></a></div>
+    </section>
+
+    <section class="closing-banner">
+      <p class="eyebrow">YOUR DAILY DOSE OF HAPPINESS</p>
+      <h2>Satu cup, sejuta <em>senyum.</em></h2>
+      <a href="#menu" class="light-button">Pilih dessert favoritmu →</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">🥭</span><span class="brand-name">mango<span>sago</span><small>STORE</small></span></a>
+    <p>Fresh mango. Happy moments.</p>
+    <small>© <span id="year"></span> Mango Sago Store. Dibuat dengan 💛</small>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawer-backdrop"></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Keranjang belanja" aria-hidden="true">
+    <div class="drawer-header"><div><p class="eyebrow">YOUR PICKS</p><h2>Keranjang</h2></div><button id="close-cart" class="icon-button" type="button" aria-label="Tutup keranjang">×</button></div>
+    <div id="cart-items" class="cart-items"><p class="cart-empty">Keranjangmu masih kosong. Yuk pilih dessert favoritmu! 🥭</p></div>
+    <div class="cart-footer"><div class="total-row"><span>Total</span><strong id="cart-total">Rp0</strong></div><button id="checkout-button" class="primary-button checkout-button" type="button" disabled>Buat ringkasan pesanan →</button><small>Ringkasan pesanan dapat disalin untuk dikirim ke penjual.</small></div>
+  </aside>
+
+  <div class="modal-backdrop" id="order-modal" role="dialog" aria-modal="true" aria-labelledby="order-title" hidden>
+    <div class="order-modal"><button class="icon-button modal-close" id="close-modal" type="button" aria-label="Tutup">×</button><p class="eyebrow">ORDER SUMMARY</p><h2 id="order-title">Pesananmu siap!</h2><p>Salin ringkasan berikut untuk dikirim kepada penjual.</p><textarea id="order-summary" readonly></textarea><button class="primary-button copy-button" id="copy-order" type="button">Salin ringkasan pesanan</button><p class="copy-feedback" id="copy-feedback" aria-live="polite"></p></div>
+  </div>
+</body>
+</html>
